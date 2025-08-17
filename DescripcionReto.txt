@@ -1,0 +1,33 @@
+Se implementará una solución basada en AWS para el cliente TEMP utilizando
+terraform:
+
+Red y Seguridad:
+● Crear una VPC con subredes públicas y privadas en al menos 2 AZs.
+● Incluir un NAT Gateway y un Internet Gateway.
+● Configurar un Security Group para permitir tráfico HTTP/HTTPS y SSH
+desde un bastion host.
+● Crear un role IAM que pueda ser asignado a instancias EC2 o servicios para
+permitir acceso a S3, CloudWatch y SSM (para conexión por Session
+Manager).
+
+Servicios Base:
+● Crear un bucket S3 para almacenamiento general de artefactos.
+● Crear una instancia EC2 con sistema operativo Linux (Ubuntu o Amazon
+Linux 2) en una subred privada.
+● Configurar acceso a esa EC2 mediante un bastión host en la subred
+pública.
+
+Automatización:
+● Implementar la infraestructura utilizando Terraform.
+● Usar tags estandarizadas (por ejemplo: Project, Owner, Environment).
+● Generar un archivo README con pasos para levantar la infraestructura y
+cómo acceder a los servicios desplegados.
+Presentación y Evaluación de Riesgos:
+
+● Arquitectura propuesta con diagrama.
+● Riesgos identificados y cómo se podrían mitigar.
+
+Consideraciones:
+- La solución debe estar implementada usando IaC.
+- El postulante debe usar su propia cuenta de AWS.
+

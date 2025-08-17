@@ -1,5 +1,5 @@
 
-# **Infraestructura de Terraform - Proyecto ACME**
+# **Infraestructura de Terraform - Proyecto TEMP**
 
 Este proyecto utiliza **Terraform** para crear una infraestructura en AWS. A través de módulos reutilizables, se define una arquitectura básica que incluye redes, instancias EC2 y almacenamiento S3.
 
@@ -148,4 +148,4 @@ Se recomienda crear una tabla DynamoDB (`terraform-lock-table`) para manejar el 
 
 ---
 
-Este `README.md` cubre la configuración de la infraestructura, las decisiones clave y cómo aplicar y gestionar el proyecto con Terraform.
+Thanks... by Anderson.Giov

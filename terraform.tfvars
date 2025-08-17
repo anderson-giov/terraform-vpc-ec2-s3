@@ -34,15 +34,15 @@ private_subnets    = ["10.0.101.0/24", "10.0.102.0/24"]
 ################################################
 ## [0] >> AZ "us-east-1a"
 ## [1] >> AZ "us-east-1b"
-nat_subnet_index = 1 ### INDICE [1] HACE REFERENCIA A LA AZ "B"
+nat_subnet_index = 1          ### INDICE [1] HACE REFERENCIA A LA AZ "B"
 
 
 #########################################
 #     VARIABLES PARA INSTANCIAS EC2     #
 #########################################
 
-public_subnet_index  = 0 ### PARA EL BASTION EN AZ "us-east-1a"
-private_subnet_index = 1 ### PARA EL SRV PRIVADO EN AZ "us-east-1b"
+public_subnet_index  = 0      ### PARA EL BASTION EN AZ "us-east-1a"
+private_subnet_index = 1      ### PARA EL SRV PRIVADO EN AZ "us-east-1b"
 
 bastion_ami           = "ami-0e58b56aa4d64231b" ### AMAZON LINUX 2 
 bastion_instance_type = "t2.micro"              ### CAPA GRATUITA AWS
@@ -50,9 +50,9 @@ bastion_instance_type = "t2.micro"              ### CAPA GRATUITA AWS
 private_ami           = "ami-0e58b56aa4d64231b" ### AMAZON LINUX 2 
 private_instance_type = "t2.micro"              ### CAPA GRATUITA AWS
 
-key_name = "key_ec2_TEMP" ### NOMBRE DEL KEY YA CREADO EN AWS
+key_name = "key_ec2_TEMP"     ### NOMBRE DEL KEY YA CREADO EN AWS
 
-bastion_allowed_ssh_cidrs = ["MI IP ADD"] ### CAMBIAR POR LA IP PUBLICA PERSONAL PARA LA CONEXION DE SSH
+bastion_allowed_ssh_cidrs = ["MI_IP_ADD/MASK"] ### CAMBIAR POR LA IP PUBLICA PERSONAL PARA LA CONEXION DE SSH
 
 
 ################################

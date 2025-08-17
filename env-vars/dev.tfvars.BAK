@@ -8,7 +8,7 @@ primary_region   = "us-east-1"
 ###########################################
 #     VARIABLES PARA LOS TAG GLOBALES     #
 ###########################################
-project     = "ACME"
+project     = "TEMP"
 owner       = "Anderson"     
 env         = "DEV"
 
@@ -50,7 +50,7 @@ bastion_instance_type = "t2.micro"                  ### CAPA GRATUITA AWS
 private_ami           = "ami-0e58b56aa4d64231b"     ### AMAZON LINUX 2 
 private_instance_type = "t2.micro"                  ### CAPA GRATUITA AWS
 
-key_name              = "key_ec2_ACME"              ### NOMBRE DEL KEY YA CREADO EN AWS
+key_name              = "key_ec2_TEMP"              ### NOMBRE DEL KEY YA CREADO EN AWS
 
 bastion_allowed_ssh_cidrs = ["179.6.171.231/32"]        ### CAMBIAR POR LA IP PUBLICA PERSONAL PARA LA CONEXION DE SSH
 
